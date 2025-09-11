@@ -5,25 +5,40 @@ body,
   padding: 0;
   margin: 0;
   box-sizing: border-box;
-  background-color: bisque;
+  background-color: #607D8B;
+  font-family: "Montserrat", sans-serif;
 }
 
-h1 {
-    margin: 5% 0;
-    padding: 20px 50px;
+#heading {
+    text-align: center;
+    padding: 50px 25px;
+    margin-bottom: 25px;
+    border: 5px solid #455A64;
     font-size: 100px;
-    font-family: fantasy;
+    color: #212121;
+    
 }
 
 .book1 {
-    font-size: 30px;
-    font-family: monospace;
+    text-align: center;
+    border: 5px solid #455A64;
+    font-size: 90px;
+    padding: 50px 25px;
+    margin-bottom: 25px;
 }
 
 .book2 {
-    font-size: 30px;
+    text-align: center;
+    border: 5px solid #455A64;
+    font-size: 90px;
+    padding: 50px 25px;
+    margin-bottom: 25px;
 }
 
 .book3 {
-    font-size: 30px;
+    text-align: center;
+    border: 5px solid #455A64;
+    font-size: 90px;
+    padding: 50px 25px;
+    margin-bottom: 25px;
 }
