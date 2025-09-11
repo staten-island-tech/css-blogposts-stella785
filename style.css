@@ -1,0 +1,29 @@
+html,
+body,
+* {
+  font-size: 10px;
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  background-color: bisque;
+}
+
+h1 {
+    margin: 5% 0;
+    padding: 20px 50px;
+    font-size: 100px;
+    font-family: fantasy;
+}
+
+.book1 {
+    font-size: 30px;
+    font-family: monospace;
+}
+
+.book2 {
+    font-size: 30px;
+}
+
+.book3 {
+    font-size: 30px;
+}
